@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.dynamic {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dynamic-items {
+    width: 20%;
+    height: 100vh;
+    background-color: rgb(29, 36, 45);
+}
+
+.dynamic-items .image {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin: 20px 0px 50px 40px;
+    gap: 30px;
+}
+
+.dynamic-items .image h1 {
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+}
+
+.dynamic-items .image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.dashboard {
+    width: 80%;
+    height: 100vh;
+    background-color: #dacdcd;
+}
+
+.dynamic-items p {
+    color: #dacdcd;
+    margin: 30px 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.dynamic-items p>a:hover,
+.dynamic-items p:hover {
+    color: #f1e9e9;
+}
+
+.dynamic-items p a {
+    color: #dacdcd;
+    text-decoration: none;
+}
+
+header {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    gap: 800px;
+}
+
+hr {
+    border: 2px solid rgb(11, 113, 237);
+}
+
+.search {
+    width: 300px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    font-size: 20px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+.search input {
+    width: 250px;
+    border: none;
+    outline: none;
+
+}
+
+.search input::placeholder {
+    font-size: 20px;
+}
+
+.bell {
+    width: 70px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bell img {
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.bell i {
+    font-size: 20px;
+}
+
+.dashboard h1 {
+    font-family: "Open Sans", sans-serif;
+    margin: 30px 0px 0px 30px;
+}
+
+.informations {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.information {
+    width: 276px;
+    height: 100px;
+    display: flex;
+    gap: 10px;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 7px;
+    margin-top: 40px;
+}
+
+.information .icon img {
+    width: 80px;
+    height: 80px;
+    margin-left: 20px;
+}
+
+.information .number {
+    width: 150px;
+    height: 100px;
+}
+
+.information .number h1 {
+    position: relative;
+    top: -30px;
+    right: 30px;
+}
+
+.information .number p {
+    color: grey;
+    top: -20px;
+    position: relative;
+}
+
+table {
+    margin: 40px 0px 0px 30px;
+    border: none;
+    background-color: #fff;
+    border-radius: 7px;
+}
+
+td {
+    border: none;
+    padding: 5px 49px 5px 30px;
+}
+
+thead {
+    height: 40px;
+}
+
+.user {
+    width: 400px;
+    height: 40px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 30px;
+}
+
+.user-img img {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+}
+
+.user-name {
+    width: 250px;
+    height: 40px;
+    text-align: start;
+    position: relative;
+    top: -28px;
+    right: 10px;
+}
+
+.user-name h1 {
+    font-size: 18px;
+    position: relative;
+    right: 30px;
+}
+
+.user-name p {
+    color: grey;
+}
+
+.software {
+    width: 200px;
+    height: 40px;
+}
+
+.software h2 {
+    font-size: 18px;
+}
+
+.software p {
+    color: grey;
+}
+
+.active {
+    width: 80px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #97e08f;
+    text-align: center;
+    padding: 5px 0px;
+}
+
+.edit {
+    color: #790de4;
+    font-weight: 900;
+}
